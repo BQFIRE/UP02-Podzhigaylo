@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace WpfApp6.Properties
+namespace UP02.Materials.Properties
 {
 
 
